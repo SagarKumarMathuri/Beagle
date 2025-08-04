@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.top-section {
+  padding: 10px;
+  margin: 10px;
+  border: #3a3a3a 1px solid;
+
+}
+
+.top-section h1 {
+ text-decoration: underline;
+}
+.top-section p{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 1em;
+  line-height: 1.1;
+}
+.img-section{
+  display: flex;
+  flex-direction: column;
+}
+.img-section h1{
+  padding: 10px;
+  text-decoration: underline;
+}
+.img-section img {
+  height: 200px;
+  width: 300px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+a {
+  margin-top: 10px;
+  margin-left: 10px;
+  text-decoration: none;
+}
+a:hover {
+   cursor: pointer;
+}
+ol {
+  padding-left: 20px;
+}
+.trivia-section {
+  padding:10px;
+  margin:10px;
+}
+.trivia-section h1 {
+  text-decoration: underline;
+  padding-bottom: 10px;
+  margin-bottom:10px;
+}
+
